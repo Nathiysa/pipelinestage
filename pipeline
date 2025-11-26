@@ -1,0 +1,7 @@
+pipeline {
+    Stage{
+          steps("Build"){ Stage { echo("Building") } };
+          steps("Test"){ Stage { echo("Testing") } };
+          steps("Deploy"){ Stage { echo("Deploying") } };
+}
+}
